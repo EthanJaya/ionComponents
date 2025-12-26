@@ -1,0 +1,59 @@
+.profile-card {
+  border-radius: 14px;
+  padding: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.profile-item {
+  --background: transparent;
+  margin-bottom: 8px;
+}
+
+.profile-avatar {
+  width: 52px;
+  height: 52px;
+}
+
+.profile-label {
+  min-width: 0;
+}
+
+.profile-name {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profile-sub {
+  font-size: 13px;
+  opacity: 0.75;
+  margin-top: 4px;
+}
+
+.profile-actions {
+  padding-top: 6px;
+}
+
+.btn-main {
+  height: 36px;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+
+  --background: #4f8cff;   // azul suave
+  --border-radius: 10px;
+}
+
+.btn-outline {
+  height: 36px;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+
+  --color: #6dd5a3;        // verde claro
+  --border-color: #6dd5a3;
+  --border-width: 2px;
+  --border-radius: 10px;
+}

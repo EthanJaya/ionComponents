@@ -1,0 +1,22 @@
+<ion-card class="profile-card">
+  <ion-item lines="none" class="profile-item">
+    <ion-avatar slot="start" class="profile-avatar">
+      <img [src]="img" [alt]="name" />
+    </ion-avatar>
+
+    <ion-label class="profile-label">
+      <h2 class="profile-name">{{ name }}</h2>
+      <p class="profile-sub">Ejemplo de ion-avatar</p>
+    </ion-label>
+  </ion-item>
+
+  <ion-card-content class="profile-actions">
+    <ion-button expand="block" class="btn-main">
+      Ver perfil
+    </ion-button>
+
+    <ion-button expand="block" fill="outline" class="btn-outline">
+      Editar
+    </ion-button>
+  </ion-card-content>
+</ion-card>
